@@ -3,3 +3,4 @@ workers/Project/DerivedData/*
 workers/Data/*
 workers/Libraries/
 workers/Resources/en.lproj/
+.DS_Store
